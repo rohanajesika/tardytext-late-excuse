@@ -1,5 +1,1 @@
-{
-  "name": "tardytext-late-excuse",
-  "private": true,
-  "type": "module"
-}
+{"description":"TardyText — boss-ready late excuses in 10 seconds.","engines":{"node":">=22"},"name":"tardytext-late-excuse","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
